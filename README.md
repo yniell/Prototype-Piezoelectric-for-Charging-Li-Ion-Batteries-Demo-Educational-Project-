@@ -14,7 +14,7 @@ Due to scope and schedule constraints, formal efficiency characterization and lo
 
 ## System Architecture
 
-# Energy Path
+### Energy Path
 
 **Piezoelectric Array**
 - Multiple piezoelectric discs configured in series/parallel to increase usable voltage and current.
@@ -36,7 +36,7 @@ Due to scope and schedule constraints, formal efficiency characterization and lo
 **Li-ion Battery**
 - Stores harvested energy.
 
-# Monitoring Path
+### Monitoring Path
 
 **Arduino Uno**
 - Reads battery voltage via ADC (voltage divider).
@@ -50,7 +50,7 @@ Due to scope and schedule constraints, formal efficiency characterization and lo
 - Battery voltage and percent
 - Status of the piezo (Idle / Active)
 
-# LED Indicator
+### LED Indicator
 - Indicates step detection or system activity state.
 
 
